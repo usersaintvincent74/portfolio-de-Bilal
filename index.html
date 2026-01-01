@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Portfolio - Travaux de Développement</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background-image: url('image.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: #2c3e50;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 50px auto;
+            padding: 40px;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 30px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            border-bottom: 2px solid #4285F4;
+            padding-bottom: 20px;
+        }
+
+        h1 { font-weight: 600; color: #4285F4; margin: 0; }
+        .subtitle { font-style: italic; color: #7f8c8d; }
+
+        .section { margin-bottom: 30px; }
+        h2 { font-size: 1.4rem; color: #34495e; border-left: 5px solid #4285F4; padding-left: 15px; }
+
+        .badge-en-cours {
+            display: inline-block;
+            background-color: #e67e22;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+        }
+
+        .description {
+            text-align: justify;
+            background: #ffffff;
+            padding: 20px;
+            border-radius: 15px;
+            border: 1px inset #eee;
+        }
+
+        .competences {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 10px;
+        }
+
+        .tag {
+            background: #f1f3f4;
+            border: 1px solid #dee2e6;
+            padding: 5px 15px;
+            border-radius: 8px;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        /* --- STYLE DE LA GALERIE --- */
+        .galerie-captures {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .capture-item { text-align: center; }
+
+        .capture-item img {
+            width: 100%;
+            height: 110px;
+            object-fit: cover;
+            border-radius: 10px;
+            border: 2px solid #ddd;
+            transition: 0.3s;
+            cursor: pointer;
+        }
+
+        .capture-item img:hover {
+            transform: scale(1.05);
+            border-color: #4285F4;
+        }
+
+        .capture-label {
+            display: block;
+            margin-top: 5px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: #4285F4;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Portfolio Professionnel</h1>
+            <p class="subtitle">Présentation de mes travaux et compétences en ingénierie logicielle</p>
+        </header>
+
+        <div class="section">
+            <div class="badge-en-cours">Phase de développement active</div>
+            <h2>Projet : Plateforme LudoMathématique</h2>
+            <p class="description">
+                Actuellement en cours de réalisation, ce projet vise à démocratiser l'apprentissage des mathématiques par une interface intuitive et ludique. 
+                L'objectif est de proposer une expérience utilisateur fluide, facilitant l'accès aux ressources pédagogiques tout en intégrant un support interactif via un assistant virtuel.
+            </p>
+        </div>
+
+        <div class="section">
+            <h2>Compétences Techniques Acquises</h2>
+            <p>Au cours de ce projet, j'ai consolidé mes fondamentaux en programmation et en intégration Web :</p>
+            <div class="competences">
+                <span class="tag">HTML5 (Structuration sémantique)</span>
+                <span class="tag">CSS3 (Stylisation & Mise en page)</span>
+                <span class="tag">Architecture de fichiers</span>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>État d'avancement</h2>
+            <ul>
+                <li><strong>Conception visuelle :</strong> Terminée (Respect des chartes graphiques modernes).</li>
+                <li><strong>Intégration du Chatbot :</strong> Terminée (Chatbot programmé, design terminé, précis).</li>
+                <li><strong>Architecture des pages :</strong> En cours de finalisation.</li>
+                <li><strong>Optimisation :</strong> Travail en cours sur la réactivité et l'ergonomie.</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Aperçu Visuel du Projet</h2>
+            <div class="galerie-captures">
+                <div class="capture-item">
+                    <a href="accueil.png" target="_blank"><img src="accueil.png" alt="Accueil"></a>
+                    <span class="capture-label">Accueil</span>
+                </div>
+                <div class="capture-item">
+                    <a href="ressource.png" target="_blank"><img src="ressource.png" alt="Ressources"></a>
+                    <span class="capture-label">Ressources</span>
+                </div>
+                <div class="capture-item">
+                    <a href="chatbot.png" target="_blank"><img src="chatbot.png" alt="Chatbot"></a>
+                    <span class="capture-label">Chatbot</span>
+                </div>
+                <div class="capture-item">
+                    <a href="contact.png" target="_blank"><img src="contact.png" alt="Contact"></a>
+                    <span class="capture-label">Contact</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
